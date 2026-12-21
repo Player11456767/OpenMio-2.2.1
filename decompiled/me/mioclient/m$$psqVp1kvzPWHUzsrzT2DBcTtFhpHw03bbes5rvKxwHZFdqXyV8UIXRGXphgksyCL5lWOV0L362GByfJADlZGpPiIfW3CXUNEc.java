@@ -1,0 +1,20 @@
+package me.mioclient;
+
+import me.mioclient.m..Q6TpN116nTCFhGaTH9wPM9NDIXLuGgdVspG2ivMANWvUjF97rUasgpX42INY1PdPHl866Z3whT2vOoOwfTsfXcVctda76tYI7;
+import me.mioclient.m..RuwmWHVRItvxmMaDM8igR6sDB2JFqHNCoY5y1NrSiPSSXCNFq1zOr96XLrzw3eMOmD03qhHi90zZikPltVAfaBEzPrjsNnK82;
+import net.minecraft.item.Item;
+
+public interface m$$psqVp1kvzPWHUzsrzT2DBcTtFhpHw03bbes5rvKxwHZFdqXyV8UIXRGXphgksyCL5lWOV0L362GByfJADlZGpPiIfW3CXUNEc
+   extends RuwmWHVRItvxmMaDM8igR6sDB2JFqHNCoY5y1NrSiPSSXCNFq1zOr96XLrzw3eMOmD03qhHi90zZikPltVAfaBEzPrjsNnK82 {
+   void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(
+      Q6TpN116nTCFhGaTH9wPM9NDIXLuGgdVspG2ivMANWvUjF97rUasgpX42INY1PdPHl866Z3whT2vOoOwfTsfXcVctda76tYI7 var1
+   );
+
+   void m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(
+      Q6TpN116nTCFhGaTH9wPM9NDIXLuGgdVspG2ivMANWvUjF97rUasgpX42INY1PdPHl866Z3whT2vOoOwfTsfXcVctda76tYI7 var1
+   );
+
+   Q6TpN116nTCFhGaTH9wPM9NDIXLuGgdVspG2ivMANWvUjF97rUasgpX42INY1PdPHl866Z3whT2vOoOwfTsfXcVctda76tYI7 m$$0cBEPKLQ6ab3e3WeUfQruAmLQn3tNYkGsamIWSNohC86wrKuXbylyfyX42FkUVrpNF7Wyrt5ZwJsA75e04SfeymRi5xbu8gbI(
+      Item var1
+   );
+}

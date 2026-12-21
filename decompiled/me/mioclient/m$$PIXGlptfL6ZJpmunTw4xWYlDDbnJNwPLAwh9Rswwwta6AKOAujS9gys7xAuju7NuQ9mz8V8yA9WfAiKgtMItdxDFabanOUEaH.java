@@ -1,0 +1,20 @@
+package me.mioclient;
+
+import me.mioclient.m..D3v71mugQrHeDKLmMzhi1aMSzx5DHixAq0tQB2QojiFIWxk9skSP3Vqlod9KusTpb4AHqnCJjncdjnKXDEFr2rHyaqVO1EB1G;
+import me.mioclient.m..mLItVi4LcZWF5MYN4j6aEwC0G7HKwTUvbjb9HLaa4xvjTM9vWWVfC6NseHpaIeEDLV0t9WZSp8YBQrM38rNOAVtvHD2IBuiDX;
+
+public final class m$$PIXGlptfL6ZJpmunTw4xWYlDDbnJNwPLAwh9Rswwwta6AKOAujS9gys7xAuju7NuQ9mz8V8yA9WfAiKgtMItdxDFabanOUEaH
+   extends mLItVi4LcZWF5MYN4j6aEwC0G7HKwTUvbjb9HLaa4xvjTM9vWWVfC6NseHpaIeEDLV0t9WZSp8YBQrM38rNOAVtvHD2IBuiDX {
+   public final D3v71mugQrHeDKLmMzhi1aMSzx5DHixAq0tQB2QojiFIWxk9skSP3Vqlod9KusTpb4AHqnCJjncdjnKXDEFr2rHyaqVO1EB1G m$$I0KWdaca8oT9GEVjgh3sxEPxtmT6ZRjPVL1CqqGYd5TBBjQ1T7O9AbNs0sySzUBCsOJdjggDRoKZ2U7i5mHhfNAJxbYXmZi9u;
+   public static int āȁ́Ё؁܁ࠁँਁଁก༁ခᄁሁጁᐁᔁᘁᜁ᠁ᤁᨁᬁᰁᴁḁἁ℁∁⌁␁━✁⠁⤁⨁⬁Ⰱⴁ⸁⼁、㄁㈁㌁㐁㔁㘁㜁㠁㤁㨁㬁㰁㴁㸁㼁䀁䄁䈁䌁䐁䔁䘁䜁䠁䤁䨁䬁䰁䴁丁企倁儁刁匁吁唁嘁圁堁夁威嬁封崁币弁态愁戁持搁攁昁朁栁椁樁欁氁洁渁漁瀁焁爁猁琁甁瘁省码礁稁笁簁紁縁缁老脁舁茁萁蔁蘁蜁蠁褁訁謁谁贁踁輁送鄁鈁錁鐁锁阁霁頁餁騁鬁鰁鴁鸁鼁ꀁꄁꈁꌁꐁꔁꘁ꜁ꠁ꤁ꨁꬁ각괁긁꼁뀁넁눁댁됁딁똁뜁렁뤁먁묁밁봁;
+
+   public m$$PIXGlptfL6ZJpmunTw4xWYlDDbnJNwPLAwh9Rswwwta6AKOAujS9gys7xAuju7NuQ9mz8V8yA9WfAiKgtMItdxDFabanOUEaH(
+      D3v71mugQrHeDKLmMzhi1aMSzx5DHixAq0tQB2QojiFIWxk9skSP3Vqlod9KusTpb4AHqnCJjncdjnKXDEFr2rHyaqVO1EB1G var1
+   ) {
+      this.m$$I0KWdaca8oT9GEVjgh3sxEPxtmT6ZRjPVL1CqqGYd5TBBjQ1T7O9AbNs0sySzUBCsOJdjggDRoKZ2U7i5mHhfNAJxbYXmZi9u = var1;
+   }
+
+   public D3v71mugQrHeDKLmMzhi1aMSzx5DHixAq0tQB2QojiFIWxk9skSP3Vqlod9KusTpb4AHqnCJjncdjnKXDEFr2rHyaqVO1EB1G m$$qDWCNwcPOHSNNyFhzEE62NH0CTlvD5qHHzxZLBAYIt1fo2VwQ0e367BmA79PmCmz3KtxD0EqmIahdRqT75CXEkeOFoSCGa5B0() {
+      return this.m$$I0KWdaca8oT9GEVjgh3sxEPxtmT6ZRjPVL1CqqGYd5TBBjQ1T7O9AbNs0sySzUBCsOJdjggDRoKZ2U7i5mHhfNAJxbYXmZi9u;
+   }
+}

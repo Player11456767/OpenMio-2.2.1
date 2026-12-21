@@ -1,0 +1,26 @@
+package me.mioclient;
+
+import me.mioclient.m..XN78nNeZjPTeXY4OmSZaTp8RNyi0kf5F8BF5I2LLxAAYFDkO2sbkKWNc6k19Opvzwhxd3Oax1dTChf5ejqDos90b2KqVlQRf7.m..zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8;
+
+record m$$1wyKGXOPalVX6mFHTLF8tXPmwe6dmF7OZSeFoDTlquJ3YfrEEQv4ILfV7rVBTPoUVYeadUOIf7f4Uyo6XEmtP8PPX8L7k7CyH$m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(
+   
+) {
+   public final String m$$8yf8hmWcwnV115J7w4KrjVhYE8HEuE4PB5pBB8AhjESSuPrGzBSt6CuiF6rDxr5CjNTMNCqTQSyatgOBJq2g3NS6lC9onnNXL;
+   public final zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8 m$$T5QjgVkXokAMhZVP1TJgOUAZr1F4IkUWPcj8rW8yv2Wz0RuU9vvXdfIZ82QkLiLNQuwut5TACp7Q9GkiqTGwMA3X7exWGnKD1;
+   public static int āȁ́Ё؁܁ࠁँਁଁก༁ခᄁሁጁᐁᔁᘁᜁ᠁ᤁᨁᬁᰁᴁḁἁ℁∁⌁␁━✁⠁⤁⨁⬁Ⰱⴁ⸁⼁、㄁㈁㌁㐁㔁㘁㜁㠁㤁㨁㬁㰁㴁㸁㼁䀁䄁䈁䌁䐁䔁䘁䜁䠁䤁䨁䬁䰁䴁丁企倁儁刁匁吁唁嘁圁堁夁威嬁封崁币弁态愁戁持搁攁昁朁栁椁樁欁氁洁渁漁瀁焁爁猁琁甁瘁省码礁稁笁簁紁縁缁老脁舁茁萁蔁蘁蜁蠁褁訁謁谁贁踁輁送鄁鈁錁鐁锁阁霁頁餁騁鬁鰁鴁鸁鼁ꀁꄁꈁꌁꐁꔁꘁ꜁ꠁ꤁ꨁꬁ각괁긁꼁뀁넁눁댁됁딁똁뜁렁뤁먁묁밁봁;
+
+   public m$$1wyKGXOPalVX6mFHTLF8tXPmwe6dmF7OZSeFoDTlquJ3YfrEEQv4ILfV7rVBTPoUVYeadUOIf7f4Uyo6XEmtP8PPX8L7k7CyH$m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(
+      String var1, zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8 var2
+   ) {
+      this.m$$8yf8hmWcwnV115J7w4KrjVhYE8HEuE4PB5pBB8AhjESSuPrGzBSt6CuiF6rDxr5CjNTMNCqTQSyatgOBJq2g3NS6lC9onnNXL = var1;
+      this.m$$T5QjgVkXokAMhZVP1TJgOUAZr1F4IkUWPcj8rW8yv2Wz0RuU9vvXdfIZ82QkLiLNQuwut5TACp7Q9GkiqTGwMA3X7exWGnKD1 = var2;
+   }
+
+   public String m$$6DnR1N8vUAlQdT9IwUHOcbIuIOO85G0aHGu2bW50NHBSKjjar66znadhQQuUCWmlr6NLkcmOoWrvxgO48JrORxNAShaUcLeGm() {
+      return this.m$$8yf8hmWcwnV115J7w4KrjVhYE8HEuE4PB5pBB8AhjESSuPrGzBSt6CuiF6rDxr5CjNTMNCqTQSyatgOBJq2g3NS6lC9onnNXL;
+   }
+
+   public zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8 m$$LBQz1Adn0FoWy74cAytRnzGF7WUoOY8i0x6ExHHeTPll1yiOvtGnl0WGA4hxakwPUukhTo2bZe1uqzrE65ig3FIzUiVA4Ogro() {
+      return this.m$$T5QjgVkXokAMhZVP1TJgOUAZr1F4IkUWPcj8rW8yv2Wz0RuU9vvXdfIZ82QkLiLNQuwut5TACp7Q9GkiqTGwMA3X7exWGnKD1;
+   }
+}

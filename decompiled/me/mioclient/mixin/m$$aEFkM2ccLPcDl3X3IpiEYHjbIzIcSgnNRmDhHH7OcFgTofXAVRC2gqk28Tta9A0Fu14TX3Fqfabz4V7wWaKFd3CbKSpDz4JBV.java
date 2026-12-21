@@ -1,0 +1,17 @@
+package me.mioclient.mixin;
+
+import net.minecraft.client.gui.screen.ChatInputSuggestor.SuggestionWindow;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.gen.Accessor;
+
+@Mixin(SuggestionWindow.class)
+public interface m$$aEFkM2ccLPcDl3X3IpiEYHjbIzIcSgnNRmDhHH7OcFgTofXAVRC2gqk28Tta9A0Fu14TX3Fqfabz4V7wWaKFd3CbKSpDz4JBV {
+   @Accessor("completed")
+   boolean isCompleted();
+
+   @Accessor("typedText")
+   String getTypedText();
+
+   @Accessor("selection")
+   int getSelection();
+}

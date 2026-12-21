@@ -1,0 +1,30 @@
+package me.mioclient.mixin;
+
+import net.minecraft.entity.LivingEntity;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.gen.Accessor;
+import org.spongepowered.asm.mixin.gen.Invoker;
+
+@Mixin(LivingEntity.class)
+public interface m$$hJf6ZDyP4YffwCzULm1zccaHSp5Br6o9dfwlEsr1iZYU2T1oa9HHdEoPLhBrOxwo4Ngm5vGo4kluwJDkgZzV6CBT9R01yr51J {
+   @Accessor("leaningPitch")
+   float mio$getLeaningPitch();
+
+   @Accessor("glidingTicks")
+   void mio$setGlidingTicks(int var1);
+
+   @Accessor("leaningPitch")
+   void mio$setLeaningPitch(float var1);
+
+   @Accessor("lastLeaningPitch")
+   float mio$getLastLeaningPitch();
+
+   @Accessor("lastLeaningPitch")
+   void mio$setLastLeaningPitch(float var1);
+
+   @Accessor("itemUseTimeLeft")
+   void setItemUseTimeLeft(int var1);
+
+   @Invoker("getHandSwingDuration")
+   int getSwingDuration();
+}
