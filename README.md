@@ -1,4 +1,4 @@
-# OpenMio 2.2.3
+# OpenMio 2.2.1
 
 <img width="379" height="263" alt="图片" src="https://github.com/user-attachments/assets/89e54c19-40da-42ba-bdb7-7b3b2b40284c" />
 
