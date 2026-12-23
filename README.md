@@ -9,7 +9,7 @@ Open-source reconstruction of the Mio Client 2.2.1 (Minecraft 1.21.5 Fabric util
 
 ```sh
 # Java 21 for compilation (--release 21)
-./gradlew build        # build/libs/mio-client-2.2.3.jar
+./gradlew build        # build/libs/mio-client-2.2.1.jar
 ./gradlew runClient    # dev launch (copy libs/mio-v2.2.3-loader.jar into run/mods/ first)
 ```
 
@@ -20,7 +20,7 @@ Open-source reconstruction of the Mio Client 2.2.1 (Minecraft 1.21.5 Fabric util
 - Minecraft 1.21.5 · Yarn `1.21.5+build.1` · Fabric Loom 1.10.1 · Gradle 8.8 (wrapper)
 - Fabric Loader 0.16.14 · Fabric API `0.128.2+1.21.5`
 - Mixin 0.8.7 + MixinExtras 0.4.1 (jar-in-jar)
-- Original `mio-v2.2.3-loader.jar` runtime dependency (see [Runtime](#runtime))
+- Original `mio-v2.2.1-loader.jar` runtime dependency (see [Runtime](#runtime))
 
 ## Layout
 
@@ -39,7 +39,7 @@ src/main/java/
 ├── dev/tr7zw/           vendored EntityCulling hooks
 ├── net/caffeinemc/      vendored Sodium vertex API
 └── nick/                compile-time view of the loader's runtime classes
-libs/mio-v2.2.3-loader.jar   original obfuscated loader — compileOnly + runtime drop-in for run/mods/
+libs/mio-v2.2.1-loader.jar   original obfuscated loader — compileOnly + runtime drop-in for run/mods/
 ```
 
 ## What works
@@ -50,10 +50,10 @@ libs/mio-v2.2.3-loader.jar   original obfuscated loader — compileOnly + runtim
 
 ## Runtime
 
-The original `mio-v2.2.3-loader.jar` (under `libs/`) ships the encrypted string pool, the `nick.Hash` / `nick.Ints` helpers and the `nick.Loader` / `nick.Plugin` Fabric entrypoint that bootstraps everything. Drop it next to this mod before launching:
+The original `mio-v2.2.1-loader.jar` (under `libs/`) ships the encrypted string pool, the `nick.Hash` / `nick.Ints` helpers and the `nick.Loader` / `nick.Plugin` Fabric entrypoint that bootstraps everything. Drop it next to this mod before launching:
 
 ```sh
-mkdir -p run/mods && cp libs/mio-v2.2.3-loader.jar run/mods/
+mkdir -p run/mods && cp libs/mio-v2.2.1-loader.jar run/mods/
 ```
 
 Same jar serves as the `compileOnly` dep at build time and the runtime mod at launch — one file, no version drift.
